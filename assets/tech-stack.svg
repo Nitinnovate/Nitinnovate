@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="416" height="211" viewBox="0 0 416 211" role="img" aria-labelledby="title desc">
+  <title id="title">Tech Stack</title>
+  <desc id="desc">HTML, CSS, JavaScript, React, Node.js and Python.</desc>
+  <rect x=".5" y=".5" width="415" height="210" rx="14" fill="#0D1117" stroke="#344052"/>
+  <g font-family="Segoe UI,Arial,sans-serif">
+    <text x="19" y="32" font-size="23" font-weight="650" fill="#00D9FF">Tech Stack</text>
+    <g fill="#151D2A" stroke="#2D3A4D">
+      <rect x="19" y="51" width="118" height="61" rx="9"/>
+      <rect x="149" y="51" width="118" height="61" rx="9"/>
+      <rect x="279" y="51" width="118" height="61" rx="9"/>
+      <rect x="19" y="125" width="118" height="61" rx="9"/>
+      <rect x="149" y="125" width="118" height="61" rx="9"/>
+      <rect x="279" y="125" width="118" height="61" rx="9"/>
+    </g>
+    <g transform="translate(29 67)">
+      <path d="M1 1h24l-2 24-10 3L3 25z" fill="#F16A37"/>
+      <path d="M7 6h13l-.3 3.2H10l.3 3H19l-.8 9-5 1.5-5.4-1.5-.3-4H11l.1 1.5 2.1.7 2.1-.7.3-3.2h-8z" fill="#fff"/>
+    </g>
+    <g transform="translate(159 67)">
+      <path d="M1 1h24l-2 24-10 3L3 25z" fill="#389BDC"/>
+      <path d="M6.7 6h13l-.3 3.4-5 3.3h4.5l-.8 8.5-5 1.5-5.4-1.5-.3-4h3.3l.2 1.7 2.2.7 2.1-.7.3-3.1H8l-.2-2.5 6.1-4H7z" fill="#fff"/>
+    </g>
+    <g transform="translate(288 69)">
+      <rect width="25" height="25" rx="4" fill="#F6D84A"/>
+      <text x="3.5" y="20.5" font-size="15" font-weight="800" fill="#18202A">JS</text>
+    </g>
+    <g transform="translate(43 155)" fill="none" stroke="#67D7F7" stroke-width="1.45">
+      <ellipse rx="14" ry="5.4"/><ellipse rx="14" ry="5.4" transform="rotate(60)"/><ellipse rx="14" ry="5.4" transform="rotate(120)"/><circle r="2.7" fill="#67D7F7" stroke="none"/>
+    </g>
+    <g transform="translate(159 140)">
+      <path d="m13 1 12 7v15l-12 7-12-7V8z" fill="none" stroke="#87D58C" stroke-width="1.8"/>
+      <text x="4.7" y="20" font-size="12" font-weight="750" fill="#87D58C">JS</text>
+    </g>
+    <g transform="translate(289 142)">
+      <path d="M13 0C7 0 6 2 6 6v2h8v1H5c-5 0-6 11-1 13l3 .3v-4c0-4 2-6 6-6h4c3 0 4-2 4-5V5c0-4-3-5-8-5z" fill="#78B7E2"/>
+      <path d="M15 27c6 0 7-2 7-6v-2h-8v-1h9c5 0 6-11 1-13l-2-.3v4c0 4-2 6-6 6h-4c-3 0-4 2-4 5v2c0 4 3 5 7 5z" fill="#FFD567"/>
+      <circle cx="10" cy="4" r="1.1" fill="#173148"/><circle cx="18" cy="23.3" r="1.1" fill="#60441C"/>
+    </g>
+    <g fill="#EEF2F8" font-size="16" font-weight="600">
+      <text x="65" y="87">HTML</text><text x="195" y="87">CSS</text><text x="319" y="87" font-size="14">JavaScript</text>
+      <text x="65" y="161">React</text><text x="195" y="161">Node.js</text><text x="321" y="161">Python</text>
+    </g>
+  </g>
+</svg>

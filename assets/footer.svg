@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="114" viewBox="0 0 880 114" role="img" aria-labelledby="title"><title id="title">Thanks for visiting. Great things are built one commit at a time.</title>
+<defs>
+  <linearGradient id="ink" x2=".95" y2=".65" gradientUnits="objectBoundingBox"><stop stop-color="#0D1117"/><stop offset=".52" stop-color="#101a2d"/><stop offset="1" stop-color="#211633"/></linearGradient>
+  <linearGradient id="spectrum"><stop stop-color="#00D9FF"/><stop offset=".48" stop-color="#6366F1"/><stop offset="1" stop-color="#C075FF"/></linearGradient>
+  <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#8fa4e0" stroke-width=".55" opacity=".18"/></pattern>
+</defs><rect width="880" height="114" rx="12" fill="url(#ink)"/><rect x="561" width="319" height="114" fill="url(#grid)"/><text x="30" y="36" fill="#68e6f7" font-family="Consolas,Menlo,monospace" font-size="15" >~/nitinnovate  $  exit</text><text x="30" y="78" fill="#eff6ff" font-family="Segoe UI,Arial,Helvetica,sans-serif" font-size="33" font-weight="700" >One commit at a time.</text><text x="850" y="77" fill="#d6c3ff" font-family="Consolas,Menlo,monospace" font-size="19" text-anchor="end">Thanks for visiting.</text><path d="M30 98H850" stroke="url(#spectrum)"/><circle cx="30" cy="98" r="3" fill="#66ebfa" class="d"/><style>@media(prefers-reduced-motion:no-preference){.d{animation:t 14s ease-in-out infinite}@keyframes t{0%,100%{transform:translateX(0)}50%{transform:translateX(820px)}}}</style>
+</svg>
