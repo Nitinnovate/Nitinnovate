@@ -19,9 +19,8 @@ const nitin = {
   handle: "@Nitinnovate",
   languages: ["Java", "Python", "JavaScript"],
   builds: ["full-stack web apps", "browser-based developer tools"],
-  designQuestion: "What should someone be able to do on their first visit?",
   hackathonLesson: "Pick one real problem and get a working version into someone’s hands.",
-  nextExperiment: "Try a new frontend or backend idea in a small project."
+  nextExperiment: "Work on a Project with a team in full Production Level"
 };
 ```
 
@@ -61,46 +60,13 @@ const nitin = {
 | HoloPurk | [Open the editor](https://holopurk.devnit.in/) | — |
 | Portfolio Website | [Visit my portfolio](https://www.devnit.in) | [Portfolio](https://github.com/Nitinnovate/Portfolio) |
 | Library | [Browse BMU Papers](https://papers.devnit.in/) | — |
-| Echos of Past | — | [Echos-Of-Past](https://github.com/Nitinnovate/Echos-Of-Past) |
+| Echos of Past | [Echos-Of-Past](https://echo-of-past.devnit.in/) | [Sourcecodet](https://github.com/Nitinnovate/Echos-Of-Past) |
 | Plant Paradise | [Visit the plant shop](https://web-project-plant-paradise.vercel.app/) | [Web_Project-Plant_Paradise](https://github.com/ManasCodez/Web_Project-Plant_Paradise) |
 
 </details>
 
 <img src="./assets/divider.svg" width="100%" alt="">
 
-## GitHub in numbers
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Nitinnovate/Nitinnovate/output/overview.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Nitinnovate/Nitinnovate/output/overview.svg">
-    <img src="./assets/snapshot/overview.svg" width="398" alt="Indexed commits, public pull requests, stars earned, original public repositories, current contribution streak and yearly contributions">
-  </picture>
-  <img src="./assets/tech-stack.svg" width="398" alt="Tech Stack: HTML, CSS, JavaScript, React, Node.js and Python">
-</p>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Nitinnovate/Nitinnovate/output/activity.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Nitinnovate/Nitinnovate/output/activity.svg">
-  <img src="./assets/snapshot/activity.svg" width="100%" alt="Weekly contributions over the past year, grouped by the Sunday that starts each week">
-</picture>
-
-<details>
-<summary>How to read these numbers</summary>
-
-GitHub commit search counts my indexed commits on default branches. Pull requests count public PRs I authored, including those in other people’s repositories. Stars count the stars earned by my original public repositories.
-
-The graph adds up each week of my GitHub contribution calendar. The current streak counts consecutive contribution days through today, or through yesterday while today is still open, using UTC dates.
-
-</details>
-
-### Contribution snake
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Nitinnovate/Nitinnovate/output/github-contribution-grid-snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Nitinnovate/Nitinnovate/output/github-contribution-grid-snake.svg">
-  <img src="./assets/snapshot/github-contribution-grid-snake.svg" width="100%" alt="An animated snake moves across my GitHub calendar, collecting squares on days I contributed">
-</picture>
 
 ## Beyond the Code
 
